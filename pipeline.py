@@ -81,7 +81,7 @@ def load(summary, settings):
     summary.to_csv(out_file, index=False)
     print(f"Wrote {len(summary)} rows to {out_file}")
 
-
+# this is the main function
 def main():
     settings = get_settings()
     payments = extract(settings)
